@@ -1,4 +1,10 @@
-Welcome to the LIDAR wiki!
+# Welcome to the LIDAR wiki!
+
+Mentor: Peter Easton  
+Student Lead: Josephine Koe  
+Team leads: Heather and Rithvik  
+
+
 
 We’ll be using the LIDAR from Neato Robotics vacuum cleaners. There are some YouTube videos if you look for “XV-11 LIDAR” or “Neato” or similar. 
  
