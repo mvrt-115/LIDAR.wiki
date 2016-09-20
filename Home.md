@@ -28,6 +28,9 @@ This is a good source for documentation on the communication to the LIDAR unit:
 <https://xv11hacking.wikispaces.com/LIDAR+Sensor>  
 <https://xv11hacking.wikispaces.com/Interfacing+LIDAR+sensor+to+other+Devices>  
 
+## Meeting powerpoints
+9/19: <https://drive.google.com/open?id=0B2Rpb6jXfAbOeFhXeHFsakFsRkU>
+
 ## Robot design (mechanical)
 (Mechanical ideas go here)
 
