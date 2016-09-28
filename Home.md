@@ -45,7 +45,8 @@ Electrical and RoboRIO must be competition-legal.  This means that the RoboRIO m
 The interface between the RoboRIO and the Arduino will be done using the digital I/O pins (DIO) on the RoboRIO.  One end of a 8-pin cable will be connected to the MVRT RoboRIO breakout board (http://www.ebay.com/itm/302022931157) and the other to the Arduino board.
 
 ## Interface between roboRIO and Arduino
-(Details will go here)
+There is an 8-pin cable between the RoboRIO and the Arduino:  
+
 
 ## Figuring out where to go and how to get there
 Once told by the human player that the robot is close to the correct shooting position, how do we determine where
