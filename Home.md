@@ -32,10 +32,17 @@ This is a good source for documentation on the communication to the LIDAR unit:
 9/19: <https://drive.google.com/open?id=0B2Rpb6jXfAbOeFhXeHFsakFsRkU>
 
 ## Robot design (mechanical)
-(Mechanical ideas go here)
+Teams are free to design their own robots, but there are some guidelines to adhere to:  
+1. The flashlight on both robots must be at the same height.  This way we only need one "goal"  
+2. The LIDAR and Arduino will be mounted on a piece of plywood.  The plywood must be removable so that it can be exchanged or taken home if necessary.  The mounts must be the same for both robots.  
+3. The LIDAR must be mounted lower than 4' off the ground.  This is the height of the goal wall  
+4. Think about the height between the LIDAR and the flashlight.  If they are mounted at the same height, the LIDAR may "see" the goal in the wall.  This may be a good or bad thing - you decide!
+
 
 ## Electrical and RoboRIO
-(Electrical and RoboRIO idea go here)
+Electrical and RoboRIO must be competition-legal.  This means that the RoboRIO must control all aspects of the robot, including controlling the motors.  The Arduino will merely "suggest" the action the RoboRIO should take, but the RoboRIO is responsible for taking that action (like driving, turning or firing).  
+  
+The interface between the RoboRIO and the Arduino will be done using the digital I/O pins (DIO) on the RoboRIO.  One end of a 8-pin cable will be connected to the MVRT RoboRIO breakout board (http://www.ebay.com/itm/302022931157) and the other to the Arduino board.
 
 ## Interface between roboRIO and Arduino
 (Details will go here)
