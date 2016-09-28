@@ -46,7 +46,7 @@ The interface between the RoboRIO and the Arduino will be done using the digital
 
 ## Interface between roboRIO and Arduino
 There is an 8-pin cable between the RoboRIO and the Arduino:  
-
+![](https://raw.githubusercontent.com/wiki/mvrt-115/LIDAR/images/lidar_pins.png)
 
 ## Figuring out where to go and how to get there
 Once told by the human player that the robot is close to the correct shooting position, how do we determine where
