@@ -55,5 +55,8 @@ the robot is and how to move it to the correct position?
 (Add theories, methods and calculations here)
 
 ## Arduino
-We'll be using the Arduino Pro Micro (similar to the Arduino Leonardo) as the brains of this project.  It will interface with the LIDAR to collect distance information, and will interface with the RoboRIO to instruct the robot how to drive.  
+We'll be using the Arduino Pro Micro (similar to the Arduino Leonardo) as the brains of this project.  It will interface with the LIDAR to collect distance information, and will interface with the RoboRIO to instruct the robot how to drive. 
+
+![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/904883bdb4770ff9c5ae4f4ddd559f4f.png)
+ 
 (Arduino-specific concepts here)
