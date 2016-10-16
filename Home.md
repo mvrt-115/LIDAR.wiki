@@ -45,9 +45,11 @@ Electrical and RoboRIO must be competition-legal.  This means that the RoboRIO m
 The interface between the RoboRIO and the Arduino will be done using the digital I/O pins (DIO) on the RoboRIO.  One end of a 8-pin cable will be connected to the MVRT RoboRIO breakout board (http://www.ebay.com/itm/302022931157) and the other to the Arduino board.
 
 ## Interface between roboRIO and Arduino
-There is an 8-pin cable between the RoboRIO and the Arduino:  
+There is an 8-pin cable between the RoboRIO and the Arduino. 
+(There's a mistake in the image.  RoboRIO pins 1-6 should be 0-5) 
 ![](https://raw.githubusercontent.com/wiki/mvrt-115/LIDAR/images/lidar_pins.png)
-
+![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/904883bdb4770ff9c5ae4f4ddd559f4f.png)
+ 
 ## Figuring out where to go and how to get there
 Once told by the human player that the robot is close to the correct shooting position, how do we determine where
 the robot is and how to move it to the correct position?
@@ -57,6 +59,12 @@ the robot is and how to move it to the correct position?
 ## Arduino
 We'll be using the Arduino Pro Micro (similar to the Arduino Leonardo) as the brains of this project.  It will interface with the LIDAR to collect distance information, and will interface with the RoboRIO to instruct the robot how to drive. 
 
-![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/904883bdb4770ff9c5ae4f4ddd559f4f.png)
- 
+You can download the Arduino IDE (integrated development environment) [here](https://www.arduino.cc/en/Main/Software).  The software runs on Windows, Mac and Linux.  After installing the IDE you should download the latest Arduino LIDAR sketches (programs) from [here](https://github.com/mvrt-115/LIDAR).  
+  
+### Arduino Sketches
+1. RobotMove - Simple sketch that shows how to get the robot to move  
+2. LidarTest - Very complete sketch that gets readings from the LIDAR and processes them  
+
+
+
 (Arduino-specific concepts here)
