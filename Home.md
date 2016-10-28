@@ -59,11 +59,14 @@ the robot is and how to move it to the correct position?
 ## Arduino
 We'll be using the Arduino Pro Micro (similar to the Arduino Leonardo) as the brains of this project.  It will interface with the LIDAR to collect distance information, and will interface with the RoboRIO to instruct the robot how to drive. 
 
-You can download the Arduino IDE (integrated development environment) [here](https://www.arduino.cc/en/Main/Software).  The software runs on Windows, Mac and Linux.  After installing the IDE you should download the latest Arduino LIDAR sketches (programs) from [here](https://github.com/mvrt-115/LIDAR).  
+You can download the Arduino IDE (integrated development environment) [here](https://www.arduino.cc/en/Main/Software).  The software runs on Windows, Mac and Linux.  After installing the IDE you should download the latest Arduino LIDAR sketches (programs) from [here](https://github.com/mvrt-115/LIDAR).
+
+You need to select the correct target board.  Go to Tools -> Board and select "Arduino Leonardo".  The Arduino Pro Micro uses the same microcontroller as the Leonardo so this is the right board to use.   
   
 ### Arduino Sketches
 1. RobotMove - Simple sketch that shows how to get the robot to move  
-2. LidarTest - Very complete sketch that gets readings from the LIDAR and processes them  
+2. LidarTest - Very complete sketch that gets readings from the LIDAR and processes them 
+3. PuppyDog - Extension of LidarTest sketch that has the robot following its owner
 
 
 
